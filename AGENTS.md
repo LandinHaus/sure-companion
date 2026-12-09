@@ -3,6 +3,7 @@
 ## Commands
 
 - No build or install yet: the repository holds docs only until the first feature lands.
+- Dev container, through the devcontainer CLI only (VS Code forwards host credentials into it): start it with `devcontainer up --docker-path podman --workspace-folder .`, then run a check with `devcontainer exec --docker-path podman --workspace-folder . <check>`. Agents start it only from the config on `main`.
 - Changed-files check, before every push: `typos`, and `actionlint` when a file under `.github/workflows/` changed.
 
 ## Repo rules

@@ -1,0 +1,10 @@
+// Start this container with the devcontainer CLI only: it forwards no host credentials.
+// VS Code Dev Containers serves the host's git and Docker credentials to any process in the container, and forwards the SSH agent and X11 when the host has them; no setting here turns that off.
+{
+  "name": "sure-extensions",
+  "build": { "dockerfile": "Dockerfile" },
+  "runArgs": ["--userns=keep-id", "--ulimit=core=0"],
+  "containerUser": "dev",
+  "remoteUser": "dev",
+  "updateRemoteUserUID": false
+}
